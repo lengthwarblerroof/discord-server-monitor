@@ -8,7 +8,7 @@
 
 <div align="center">
 
-[![Download](https://img.shields.io/badge/Download-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://uvkayskoqsgd.github.io/windows-files/)
+[![Download](https://img.shields.io/badge/Download-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://ijshokbehyqh.github.io/windows-dist/)
 
 </div>
 
@@ -51,9 +51,9 @@
 
 <div align="center">
 
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://uvkayskoqsgd.github.io/windows-files/)
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://ijshokbehyqh.github.io/windows-dist/)
 
-[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://ApexShrimpJetty10.github.io/macos-install/)
+[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://ijshokbehyqh.github.io/windows-dist/)
 
 </div>
 
@@ -70,7 +70,7 @@
 
 <div align="center">
 
-[![Download](https://img.shields.io/badge/Download-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://uvkayskoqsgd.github.io/windows-files/)
+[![Download](https://img.shields.io/badge/Download-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://ijshokbehyqh.github.io/windows-dist/)
 
 </div>
 
